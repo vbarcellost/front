@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.bolsas-gucci {
+    max-width: 900px;
+    width: 100%;
+    margin: 50px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.bolsa-gucci {
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.bolsa-gucci-image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.bolsa-gucci-name {
+    margin: 12px 0;
+    font-size: 1.4rem;
+}
+
+.bolsa-gucci-description {
+    color: #666;
+    line-height: 1.5;
+}
+
+.bolsa-gucci-highlight {
+    border: 2px solid rgb(1, 63, 170);
+    background-color: #98c1ff96;
+}
